@@ -4,4 +4,4 @@ Baasic AngularJS library provides integration access to [Baasic REST API](http:/
 
 ## Documentation
 
-Please proceed to SDK documentation [here](_Sidebar.md).
+Please proceed to SDK documentation [here](_Sidebar).
