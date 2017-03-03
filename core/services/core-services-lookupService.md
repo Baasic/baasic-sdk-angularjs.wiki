@@ -1,0 +1,38 @@
+# baasicLookupService
+
+Baasic Lookup Service provides an easy way to consume Baasic Lookup REST API end-points. In order to obtain needed routes `baasicLookupService` uses `baasicLookupRouteService`.
+
+
+
+* * *
+
+### baasicLookupService.get() 
+
+Returns a promise that is resolved once the get action has been performed. Success response returns the lookup resources.
+
+
+**Example**:
+```js
+baasicLookupService.get()
+.success(function (data) {
+  // perform success action here
+})
+.error(function (response, status, headers, config) {
+  // perform error handling here
+});
+```
+
+
+
+* * *
+
+**Notes:**
+ - Refer to the [Baasic REST API](http://dev.baasic.com/api/reference/home) for detailed information about available Baasic REST API end-points.
+ - All end-point objects are transformed by the associated route service.
+
+
+
+
+
+
+
