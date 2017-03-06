@@ -1,6 +1,6 @@
 # baasicRoleService
 
-Baasic Role Service provides an easy way to consume Baasic Role REST API end-points. In order to obtain needed routes `baasicRoleService` uses `baasicRoleRouteService`.
+Baasic Role Service provides an easy way to consume Baasic Role REST API end-points.
 
 
 
@@ -68,11 +68,7 @@ baasicRoleService.create({
 
 ### baasicRoleService.update() 
 
-Returns a promise that is resolved once the update role action has been performed; this action updates a role. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicRoleService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(role);
-var uri = params['model'].links('put').href;
-```
+Returns a promise that is resolved once the update role action has been performed; this action updates a role.
 
 
 **Example**:
@@ -91,11 +87,7 @@ baasicRoleService.update(role)
 
 ### baasicRoleService.remove() 
 
-Returns a promise that is resolved once the remove role action has been performed. This action will remove a role from the system, if completed successfully. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicRoleService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(role);
-var uri = params['model'].links('delete').href;
-```
+Returns a promise that is resolved once the remove role action has been performed. This action will remove a role from the system, if completed successfully.
 
 
 **Example**:
@@ -113,12 +105,12 @@ baasicRoleService.remove(role)
 
 ### baasicRoleService.routeService() 
 
-Provides direct access to `baasicRoleRouteService`.
+Provides direct access to route definition.
 
 
 **Example**:
 ```js
-baasicRoleService.routeService.get.expand(expandObject);
+baasicRoleService.routeService.get('<id>', expandObject);
 ```
 
 

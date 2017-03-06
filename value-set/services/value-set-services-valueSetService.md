@@ -1,6 +1,6 @@
 # baasicValueSetService
 
-Baasic Value Set Service provides an easy way to consume Baasic Value Set REST end-points. In order to obtain needed routes `baasicValueSetService` uses `baasicValueSetRouteService`.
+Baasic Value Set Service provides an easy way to consume Baasic Value Set REST end-points.
 
 
 
@@ -69,11 +69,7 @@ baasicValueSetService.create({
 
 ### baasicValueSetService.update() 
 
-Returns a promise that is resolved once the update value set action has been performed; this action updates a value set resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicValueSetService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(valueSet);
-var uri = params['model'].links('put').href;
-```
+Returns a promise that is resolved once the update value set action has been performed; this action updates a value set resource.
 
 
 **Example**:
@@ -92,11 +88,7 @@ baasicValueSetService.update(valueSet)
 
 ### baasicValueSetService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action will delete a value set resource if the action is completed successfully. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicValueSetService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(valueSet);
-var uri = params['model'].links('delete').href;
-```
+Returns a promise that is resolved once the remove action has been performed. This action will delete a value set resource if the action is completed successfully.
 
 
 **Example**:
@@ -114,12 +106,12 @@ baasicValueSetService.remove(valueSet)
 
 ### baasicValueSetService.routeService() 
 
-Provides direct access to `baasicValueSetRouteService`.
+Provides direct access to route defintion.
 
 
 **Example**:
 ```js
-baasicValueSetService.routeService.get.expand(expandObject);
+baasicValueSetService.routeService.get('<id>', expandObject);
 ```
 
 
@@ -186,11 +178,7 @@ baasicValueSetService.items.create({
 
 ### baasicValueSetService.items.update() 
 
-Returns a promise that is resolved once the update value set item action has been performed; this action updates a value set item resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicValueSetService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(valueSetItem);
-var uri = params['model'].links('put').href;
-```
+Returns a promise that is resolved once the update value set item action has been performed; this action updates a value set item resource.
 
 
 **Example**:
@@ -209,11 +197,7 @@ baasicValueSetService.items.update(valueSetItem)
 
 ### baasicValueSetService.items.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action will delete a value set item if the action is completed successfully. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicValueSetService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(valueSetItem);
-var uri = params['model'].links('delete').href;
-```
+Returns a promise that is resolved once the remove action has been performed. This action will delete a value set item if the action is completed successfully.
 
 
 **Example**:

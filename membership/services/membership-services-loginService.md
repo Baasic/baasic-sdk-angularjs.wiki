@@ -1,6 +1,6 @@
 # baasicLoginService
 
-Baasic Register Service provides an easy way to consume Baasic Application Registration REST API end-points. In order to obtain needed routes `baasicLoginService` uses `baasicLoginRouteService`.
+Baasic Register Service provides an easy way to consume Baasic Application Registration REST API end-points.
 
 
 
@@ -64,12 +64,12 @@ baasicLoginService.logout(token.access_token, token.token_type)
 
 ### baasicLoginService.routeService() 
 
-Provides direct access to `baasicLoginRouteService`.
+Provides direct access to route definition.
 
 
 **Example**:
 ```js
-baasicLoginService.routeService.get.expand(expandObject);
+baasicLoginService.routeService.get('<id>', expandObject);
 ```
 
 
@@ -125,12 +125,6 @@ Parses social provider response parameters.
 ```js
 baasicLoginService.social.parseResponse('<provider>');
 ```
-
-
-### baasicLoginService.&lt;anonymous&gt;~transformData() 
-
-Returns url encoded form data.
-
 
 
 

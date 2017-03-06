@@ -1,6 +1,6 @@
 # baasicKeyValueService
 
-Baasic Key Value Service provides an easy way to consume Baasic Key Value REST API end-points. In order to obtain needed routes `baasicKeyValueService` uses `baasicKeyValueRouteService`.
+Baasic Key Value Service provides an easy way to consume Baasic Key Value REST API end-points.
 
 
 
@@ -68,11 +68,7 @@ baasicKeyValueService.create({
 
 ### baasicKeyValueService.update() 
 
-Returns a promise that is resolved once the update key value action has been performed; this action updates a key value resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicKeyValueRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(keyValue);
-var uri = params['model'].links('put').href;
-```
+Returns a promise that is resolved once the update key value action has been performed; this action updates a key value resource.
 
 
 **Example**:
@@ -91,11 +87,7 @@ baasicKeyValueService.update(keyValue)
 
 ### baasicKeyValueService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action will remove a key value resource from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicKeyValueRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
-```
-var params = baasicApiService.removeParams(keyValue);
-var uri = params['model'].links('delete').href;
-```
+Returns a promise that is resolved once the remove action has been performed. This action will remove a key value resource from the system if successfully completed.
 
 
 **Example**:
@@ -113,12 +105,12 @@ baasicKeyValueService.remove(keyValue)
 
 ### baasicKeyValueService.routeService() 
 
-Provides direct access to `baasicKeyValueRouteService`.
+Provides direct access to routeDefinition.
 
 
 **Example**:
 ```js
-baasicKeyValueService.routeService.get.expand(expandObject);
+baasicKeyValueService.routeService.get('<id>', { embed:'<embeds>', fields: '<fields>' });
 ```
 
 

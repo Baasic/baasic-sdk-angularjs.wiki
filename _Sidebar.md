@@ -1,12 +1,7 @@
 **Baasic SDK Navigation**
 
  * [.gitignore](.gitignore)
- * [LICENSE.txt](LICENSE.txt)
- * [README](README)
- * [bower.json](bower.json)
- * [gulpfile.js](gulpfile.js)
  * [home](home)
- * [package.json](package.json)
 
 * NuGet
 
@@ -82,8 +77,8 @@
 
 * membership/services
 
- * [loginRouteService](membership-services-loginRouteService)
  * [loginService](membership-services-loginService)
+ * [loginRouteService](membership-services-loginRouteService)
  * [passwordRecoveryRouteService](membership-services-passwordRecoveryRouteService)
  * [passwordRecoveryService](membership-services-passwordRecoveryService)
  * [registerRouteService](membership-services-registerRouteService)
@@ -129,6 +124,15 @@
  * [permissionsRouteService](security-services-permissionsRouteService)
  * [permissionsService](security-services-permissionsService)
  * [recaptchaService](security-services-recaptchaService)
+
+* templating
+
+ * [baasicTemplating.moduleDefinition](templating-baasicTemplating.moduleDefinition)
+
+* templating/services
+
+ * [templatingRouteService](templating-services-templatingRouteService)
+ * [templatingService](templating-services-templatingService)
 
 * user-profile
 
