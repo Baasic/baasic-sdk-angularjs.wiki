@@ -3,10 +3,6 @@
  * [.gitignore](.gitignore)
  * [home](home)
 
-* NuGet
-
- * [Baasic.Angular.nuspec](Baasic.Angular.nuspec)
-
 * app-settings
 
  * [baasicAppSettings.moduleDefinition](app-settings-baasicAppSettings.moduleDefinition)
@@ -36,6 +32,44 @@
  * [articleSettingsService](articles-services-articleSettingsService)
  * [articleTagsRouteService](articles-services-articleTagsRouteService)
  * [articleTagsService](articles-services-articleTagsService)
+
+* commerce
+
+ * [baasicCommerce.moduleDefinition](commerce-baasicCommerce.moduleDefinition)
+
+* commerce/services
+
+ * [commerceCustomerPaymentMethodRouteService](commerce-services-commerceCustomerPaymentMethodRouteService)
+ * [commerceCustomerPaymentMethodService](commerce-services-commerceCustomerPaymentMethodService)
+ * [commerceCustomerRouteService](commerce-services-commerceCustomerRouteService)
+ * [commerceCustomerService](commerce-services-commerceCustomerService)
+ * [commerceInvoiceRouteService](commerce-services-commerceInvoiceRouteService)
+ * [commerceInvoiceService](commerce-services-commerceInvoiceService)
+ * [commercePaymentTransactionRouteService](commerce-services-commercePaymentTransactionRouteService)
+ * [commercePaymentTransactionService](commerce-services-commercePaymentTransactionService)
+ * [commerceProductRouteService](commerce-services-commerceProductRouteService)
+ * [commerceProductService](commerce-services-commerceProductService)
+ * [commerceRouteService](commerce-services-commerceRouteService)
+ * [commerceService](commerce-services-commerceService)
+
+* commerce/services/lookups
+
+ * [commerceAddressTypeRouteService](commerce-services-lookups-commerceAddressTypeRouteService)
+ * [commerceAddressTypeService](commerce-services-lookups-commerceAddressTypeService)
+ * [commerceCountryRouteService](commerce-services-lookups-commerceCountryRouteService)
+ * [commerceCountryService](commerce-services-lookups-commerceCountryService)
+ * [commerceCountryStateRouteService](commerce-services-lookups-commerceCountryStateRouteService)
+ * [commerceCountryStateService](commerce-services-lookups-commerceCountryStateService)
+ * [commerceInvoiceStatusRouteService](commerce-services-lookups-commerceInvoiceStatusRouteService)
+ * [commerceInvoiceStatusService](commerce-services-lookups-commerceInvoiceStatusService)
+ * [commercePaymentMethodRouteService](commerce-services-lookups-commercePaymentMethodRouteService)
+ * [commercePaymentMethodService](commerce-services-lookups-commercePaymentMethodService)
+ * [commercePaymentTransactionStatusRouteService](commerce-services-lookups-commercePaymentTransactionStatusRouteService)
+ * [commercePaymentTransactionStatusService](commerce-services-lookups-commercePaymentTransactionStatusService)
+ * [commerceRecurringCyclePeriodTypeRouteService](commerce-services-lookups-commerceRecurringCyclePeriodTypeRouteService)
+ * [commerceRecurringCyclePeriodTypeService](commerce-services-lookups-commerceRecurringCyclePeriodTypeService)
+ * [commerceSubscriptionStatusRouteService](commerce-services-lookups-commerceSubscriptionStatusRouteService)
+ * [commerceSubscriptionStatusService](commerce-services-lookups-commerceSubscriptionStatusService)
 
 * core
 
@@ -121,9 +155,9 @@
 * security/services
 
  * [authorizationService](security-services-authorizationService)
- * [permissionsRouteService](security-services-permissionsRouteService)
  * [permissionsService](security-services-permissionsService)
  * [recaptchaService](security-services-recaptchaService)
+ * [permissionsRouteService](security-services-permissionsRouteService)
 
 * templating
 

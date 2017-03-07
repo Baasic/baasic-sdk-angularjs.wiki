@@ -14,8 +14,7 @@ Create an application.
 **Example**:
 ```js
 var app = baasicApp.create('<api-key>', {
-    apiRootUrl : 'api.baasic.com',
-	// for beta please use "beta" as a desired version
+    apiRootUrl : 'api.baasic.com',	
     apiVersion : '<version>' 
 });      
 ```

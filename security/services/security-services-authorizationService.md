@@ -79,7 +79,7 @@ baasicLoginService.login({
 
 ### baasicAuthorizationService.resetPermissions() 
 
-Retrives user permission hash. This action should be performed when user information is updated.
+Resets user permissions.
 
 
 **Example**:

@@ -32,11 +32,7 @@ Returns a promise that is resolved once the getActions action has been performed
 
 **Example**:
 ```js
-baasicPermissionsService.find({
-  pageNumber : 1,
-  pageSize : 10,
-  orderBy : '<field>',
-  orderDirection : '<asc|desc>',
+baasicPermissionsService.getActions({
   search : '<search-phrase>'
 })
 .success(function (collection) {
