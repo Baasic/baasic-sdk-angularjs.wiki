@@ -127,6 +127,17 @@ baasicLoginService.social.parseResponse('<provider>');
 ```
 
 
+### baasicLoginService.social.routeService() 
+
+Provides direct access to route definition.
+
+
+**Example**:
+```js
+baasicLoginService.social.routeService.get('<id>', expandObject);
+```
+
+
 
 * * *
 
