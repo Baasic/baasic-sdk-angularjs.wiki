@@ -153,7 +153,7 @@ Provides direct access to `baasicDynamicSchemaRouteService`.
 
 **Example**:
 ```js
-baasicDynamicSchemaService.routeService.get.expand(expandObject);
+baasicDynamicSchemaService.routeService.get(expandObject);
 ```
 
 

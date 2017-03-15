@@ -119,7 +119,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicCommerceCustomerPaymentMethodService.routeService.get.expand(expandObject);
+baasicCommerceCustomerPaymentMethodService.routeService.get(expandObject);
 ```
 
 

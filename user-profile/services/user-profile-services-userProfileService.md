@@ -194,7 +194,7 @@ Provides direct access to `userProfileRouteService`.
 
 **Example**:
 ```js
-baasicUserProfileService.routeService.get.expand(expandObject);
+baasicUserProfileService.routeService.get(expandObject);
 ```
 
 

@@ -106,7 +106,7 @@ baasicValueSetService.remove(valueSet)
 
 ### baasicValueSetService.routeService() 
 
-Provides direct access to route defintion.
+Provides direct access to route definition.
 
 
 **Example**:

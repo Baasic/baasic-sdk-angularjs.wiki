@@ -179,7 +179,7 @@ Provides direct access to `baasicPermissionsRouteService`.
 
 **Example**:
 ```js
-baasicPermissionsService.routeService.get.expand(expandObject);
+baasicPermissionsService.routeService.get(expandObject);
 ```
 
 

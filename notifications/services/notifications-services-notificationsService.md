@@ -753,7 +753,7 @@ Provides direct access to `baasicNotificationsRouteService`.
 
 **Example**:
 ```js
-baasicNotificationsService.routeService.publish.create.expand({});
+baasicNotificationsService.routeService.publish.create({});
 ```
 
 

@@ -253,7 +253,7 @@ Provides direct access to `baasicUserRouteService`.
 
 **Example**:
 ```js
-baasicUserService.routeService.get.expand(expandObject);
+baasicUserService.routeService.get(expandObject);
 ```
 
 

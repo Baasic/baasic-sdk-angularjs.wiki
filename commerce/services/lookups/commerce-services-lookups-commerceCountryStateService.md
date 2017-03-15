@@ -177,7 +177,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicCommerceCountryStateService.routeService.get.expand(expandObject);
+baasicCommerceCountryStateService.routeService.get(expandObject);
 ```
 
 

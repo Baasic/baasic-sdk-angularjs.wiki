@@ -53,7 +53,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicMeteringSettingsService.routeService.get.expand(expandObject);
+baasicMeteringSettingsService.routeService.get(expandObject);
 ```
 
 

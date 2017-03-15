@@ -141,7 +141,7 @@ Provides direct access to `baasicArticleRatingsRouteService`.
 
 **Example**:
 ```js
-baasicArticleRatingsService.routeService.get.expand(expandObject);
+baasicArticleRatingsService.routeService.get(expandObject);
 ```
 
 

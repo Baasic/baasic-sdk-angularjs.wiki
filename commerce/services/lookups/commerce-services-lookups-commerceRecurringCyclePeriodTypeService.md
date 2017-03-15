@@ -176,7 +176,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicCommerceRecurringCyclePeriodTypeService.routeService.get.expand(expandObject);
+baasicCommerceRecurringCyclePeriodTypeService.routeService.get(expandObject);
 ```
 
 

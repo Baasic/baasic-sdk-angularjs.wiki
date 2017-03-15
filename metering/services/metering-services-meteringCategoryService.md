@@ -121,7 +121,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicMeteringCategoryService.routeService.get.expand(expandObject);
+baasicMeteringCategoryService.routeService.get(expandObject);
 ```
 
 

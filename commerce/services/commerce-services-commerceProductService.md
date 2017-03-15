@@ -123,7 +123,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicCommerceProductService.routeService.get.expand(expandObject);
+baasicCommerceProductService.routeService.get(expandObject);
 ```
 
 

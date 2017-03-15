@@ -138,7 +138,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicCommerceService.routeService.get.expand(expandObject);
+baasicCommerceService.routeService.get(expandObject);
 ```
 
 

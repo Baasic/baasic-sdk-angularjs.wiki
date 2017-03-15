@@ -98,7 +98,7 @@ Provides direct access to `baasicArticleTagsRouteService`.
 
 **Example**:
 ```js
-baasicArticleTagsService.routeService.get.expand(expandObject);
+baasicArticleTagsService.routeService.get(expandObject);
 ```
 
 

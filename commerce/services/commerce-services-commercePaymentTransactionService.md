@@ -98,7 +98,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicCommercePaymentTransactionService.routeService.get.expand(expandObject);
+baasicCommercePaymentTransactionService.routeService.get(expandObject);
 ```
 
 

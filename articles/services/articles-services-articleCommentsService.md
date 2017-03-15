@@ -305,7 +305,7 @@ Provides direct access to `baasicArticleCommentsRouteService`.
 
 **Example**:
 ```js
-baasicArticleCommentsService.routeService.get.expand(expandObject);
+baasicArticleCommentsService.routeService.get(expandObject);
 ```
 
 

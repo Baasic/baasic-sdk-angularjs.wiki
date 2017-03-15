@@ -1688,7 +1688,7 @@ Provides direct access to `baasicArticleRouteService`.
 
 **Example**:
 ```js
-baasicArticleService.routeService.get.expand(expandObject);
+baasicArticleService.routeService.get(expandObject);
 ```
 
 

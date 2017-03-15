@@ -53,7 +53,7 @@ Provides direct access to `baasicArticleSettingsRouteService`.
 
 **Example**:
 ```js
-baasicArticleSettingsService.routeService.get.expand(expandObject);
+baasicArticleSettingsService.routeService.get(expandObject);
 ```
 
 

@@ -136,7 +136,7 @@ Provides direct access to `routeService`.
 
 **Example**:
 ```js
-baasicMeteringService.routeService.get.expand(expandObject);
+baasicMeteringService.routeService.get(expandObject);
 ```
 
 

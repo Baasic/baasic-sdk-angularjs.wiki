@@ -118,7 +118,7 @@ Provides direct access to `baasicKeyValueRouteService`.
 
 **Example**:
 ```js
-baasicTemplatingService.routeService.get.expand(expandObject);
+baasicTemplatingService.routeService.get(expandObject);
 ```
 
 

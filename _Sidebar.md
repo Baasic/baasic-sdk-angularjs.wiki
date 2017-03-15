@@ -18,20 +18,20 @@
 
 * articles/services
 
- * [articleCommentRepliesRouteService](articles-services-articleCommentRepliesRouteService)
  * [articleCommentRepliesService](articles-services-articleCommentRepliesService)
- * [articleCommentsRouteService](articles-services-articleCommentsRouteService)
  * [articleCommentsService](articles-services-articleCommentsService)
- * [articleFilesRouteService](articles-services-articleFilesRouteService)
  * [articleFilesService](articles-services-articleFilesService)
- * [articleRatingsRouteService](articles-services-articleRatingsRouteService)
  * [articleRatingsService](articles-services-articleRatingsService)
- * [articleRouteService](articles-services-articleRouteService)
  * [articleService](articles-services-articleService)
- * [articleSettingsRouteService](articles-services-articleSettingsRouteService)
  * [articleSettingsService](articles-services-articleSettingsService)
- * [articleTagsRouteService](articles-services-articleTagsRouteService)
  * [articleTagsService](articles-services-articleTagsService)
+ * [articleCommentRepliesRouteService](articles-services-articleCommentRepliesRouteService)
+ * [articleCommentsRouteService](articles-services-articleCommentsRouteService)
+ * [articleFilesRouteService](articles-services-articleFilesRouteService)
+ * [articleRatingsRouteService](articles-services-articleRatingsRouteService)
+ * [articleRouteService](articles-services-articleRouteService)
+ * [articleSettingsRouteService](articles-services-articleSettingsRouteService)
+ * [articleTagsRouteService](articles-services-articleTagsRouteService)
 
 * commerce
 
@@ -95,6 +95,15 @@
  * [dynamicResourceService](dynamic-resource-services-dynamicResourceService)
  * [dynamicSchemaRouteService](dynamic-resource-services-dynamicSchemaRouteService)
  * [dynamicSchemaService](dynamic-resource-services-dynamicSchemaService)
+
+* files
+
+ * [baasicFiles.moduleDefinition](files-baasicFiles.moduleDefinition)
+
+* files/services
+
+ * [filesService](files-services-filesService)
+ * [mediaVaultService](files-services-mediaVaultService)
 
 * key-value
 
@@ -174,12 +183,12 @@
 
 * user-profile/services
 
- * [companyRouteService](user-profile-services-companyRouteService)
  * [companyService](user-profile-services-companyService)
- * [organizationRouteService](user-profile-services-organizationRouteService)
  * [organizationService](user-profile-services-organizationService)
- * [skillRouteService](user-profile-services-skillRouteService)
  * [skillService](user-profile-services-skillService)
+ * [companyRouteService](user-profile-services-companyRouteService)
+ * [organizationRouteService](user-profile-services-organizationRouteService)
+ * [skillRouteService](user-profile-services-skillRouteService)
  * [userEducationRouteService](user-profile-services-userEducationRouteService)
  * [userEducationService](user-profile-services-userEducationService)
  * [userProfileAvatarRouteService](user-profile-services-userProfileAvatarRouteService)

@@ -148,7 +148,7 @@ Provides direct access to `baasicDynamicResourceRouteService`.
 
 **Example**:
 ```js
-baasicDynamicResourceService.routeService.get.expand(expandObject);
+baasicDynamicResourceService.routeService.get(expandObject);
 ```
 
 
